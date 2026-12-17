@@ -1,0 +1,26 @@
+[
+    {
+        "merged": "com.jaden.appjaden.app-mergeDebugResources-43:/layout/item_mascota.xml",
+        "source": "com.jaden.appjaden.app-main-46:/layout/item_mascota.xml"
+    },
+    {
+        "merged": "com.jaden.appjaden.app-mergeDebugResources-43:/layout/fragment_mascotas.xml",
+        "source": "com.jaden.appjaden.app-main-46:/layout/fragment_mascotas.xml"
+    },
+    {
+        "merged": "com.jaden.appjaden.app-mergeDebugResources-43:/layout/activity_home.xml",
+        "source": "com.jaden.appjaden.app-main-46:/layout/activity_home.xml"
+    },
+    {
+        "merged": "com.jaden.appjaden.app-mergeDebugResources-43:/layout/fragment_api.xml",
+        "source": "com.jaden.appjaden.app-main-46:/layout/fragment_api.xml"
+    },
+    {
+        "merged": "com.jaden.appjaden.app-mergeDebugResources-43:/layout/activity_registro.xml",
+        "source": "com.jaden.appjaden.app-main-46:/layout/activity_registro.xml"
+    },
+    {
+        "merged": "com.jaden.appjaden.app-mergeDebugResources-43:/layout/item_product.xml",
+        "source": "com.jaden.appjaden.app-main-46:/layout/item_product.xml"
+    }
+]

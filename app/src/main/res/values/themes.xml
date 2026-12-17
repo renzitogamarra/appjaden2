@@ -1,0 +1,5 @@
+<resources>
+    <style name="Theme.AppJaden" parent="Theme.Material3.Light.NoActionBar">
+        <item name="colorPrimary">@color/purple_500</item>
+    </style>
+</resources>

@@ -1,0 +1,11 @@
+<?xml version="1.0" encoding="utf-8"?>
+<menu xmlns:android="http://schemas.android.com/apk/res/android">
+    <item
+        android:id="@+id/nav_api"
+        android:icon="@drawable/ic_cloud"
+        android:title="@string/nav_api" />
+    <item
+        android:id="@+id/nav_mascotas"
+        android:icon="@drawable/ic_pets"
+        android:title="@string/nav_mascotas" />
+</menu>

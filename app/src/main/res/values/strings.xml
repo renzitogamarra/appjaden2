@@ -1,0 +1,13 @@
+<resources>
+    <string name="app_name">appjaden</string>
+    <string name="registro_titulo">Registro de mascotas</string>
+    <string name="hint_codigo">Código</string>
+    <string name="hint_nombre">Nombre</string>
+    <string name="hint_tipo">Tipo (perro, gato, etc.)</string>
+    <string name="hint_edad">Edad</string>
+    <string name="guardar">Guardar</string>
+    <string name="ingresar">Ingresar</string>
+    <string name="nav_api">API</string>
+    <string name="nav_mascotas">Mis Mascotas</string>
+    <string name="sin_mascotas">Aún no hay mascotas registradas</string>
+</resources>
